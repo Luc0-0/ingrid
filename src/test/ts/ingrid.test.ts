@@ -67,6 +67,11 @@ a   b    c
     const result = getBorders(lines)
     assert.deepEqual(result, [3, 7, 8])
   })
+
+  it('returns empty array for empty input', () => {
+    const result = getBorders([])
+    assert.deepEqual(result, [])
+  })
 })
 
 describe('parse()', () => {
